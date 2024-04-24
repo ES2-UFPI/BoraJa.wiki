@@ -11,5 +11,6 @@ Bme-vindo(a) a Wiki do projeto _BoraJá_, uma aplicação mobile para compartilh
 
 ## Docs
 
+- [Arquitetura](https://github.com/ES2-UFPI/BoraJa/wiki/Arquitetura)
 - [Levantamento de requisitos](https://github.com/ES2-UFPI/BoraJa/wiki/Requisitos)
 - [Tutoriais](https://github.com/ES2-UFPI/BoraJa/wiki/Tutorais)
