@@ -1,6 +1,6 @@
 # ![BoraJa](https://i.ibb.co/c1zpjX2/Whats-App-Image-2024-04-24-at-13-25-24.jpg)
 
-Bme-vindo(a) a Wiki do projeto _BoraJá_, uma aplicação mobile para compartilhamento de caronas remuneradas.
+Bme-vindo(a) a Wiki do projeto _BoraJá!_, uma aplicação mobile para compartilhamento inteligente de caronas remuneradas.
 
 ## Devs
 
@@ -11,6 +11,6 @@ Bme-vindo(a) a Wiki do projeto _BoraJá_, uma aplicação mobile para compartilh
 
 ## Docs
 
-- [Arquitetura](https://github.com/ES2-UFPI/BoraJa/wiki/Arquitetura)
-- [Levantamento de requisitos](https://github.com/ES2-UFPI/BoraJa/wiki/Requisitos)
+- [Arquitetura do Projeto](https://github.com/ES2-UFPI/BoraJa/wiki/Arquitetura-do-Projeto)
+- [Levantamento de Requisitos](https://github.com/ES2-UFPI/BoraJa/wiki/Requisitos)
 - [Tutoriais](https://github.com/ES2-UFPI/BoraJa/wiki/Tutorais)
