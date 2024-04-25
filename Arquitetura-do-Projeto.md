@@ -1,18 +1,14 @@
-<p align="center"> 
-<img src="">
-</p>
-
 # Visão geral 🌐
 
-O projeto será desenvolvido utilizando uma arquitetura cliente-servidor, muito utilizado em aplicações mobile e web. Para tal serão utilizados os frameworks React Native para a aplicação mobile, e Spring Boot para o servidor Backend. Para o banco de dados utilizaremos Postgres. Separando estes componentes o produto se torna potencialmente escalável e resiliente a falhas.
+O BoraJá! será construído com base em uma arquitetura cliente-servidor, amplamente empregada em aplicações móveis e web devido à sua eficiência e escalabilidade. Para a camada do cliente, faremos uso do framework React Native, ideal para o desenvolvimento ágil e a criação de interfaces dinâmicas e responsivas para dispositivos móveis. No servidor, adotaremos o Spring Boot, uma escolha robusta e confiável para o desenvolvimento de aplicativos Java baseados em microserviços, garantindo uma gestão eficiente da lógica de negócios e a exposição de uma API RESTful consistente. O banco de dados PostgreSQL será utilizado para armazenar e gerenciar os dados essenciais do sistema, oferecendo recursos avançados de segurança, confiabilidade e desempenho.
 
 <p align="center"> 
-<img src="https://i.imgur.com/jJdiZTR.png">
+    <img src="https://i.imgur.com/jJdiZTR.png" width="500">
 </p>
 
+Ao separar esses componentes, o BoraJá! se tornará uma plataforma potencialmente escalável e resiliente a falhas, preparada para lidar com um alto volume de demanda e oferecer uma experiência consistente e confiável para os usuários.
 
 ***
-
 
 # Definição Tecnológica 💻
 
@@ -29,16 +25,18 @@ Podemos definir também outras tecnologias e serviços que iremos utilizar para 
 - **Visual Studio Code**: editor de código-fonte;
 - **Heroku**: servidor para implantação da API;
 - **Expo**: servidor para implantação da versão mobile.
+- **Zustand:** gerenciamento de estado no cliente;
 
+Adicionalmente, podem ser incorporados possíveis serviços externos:
+
+- **API de Pagamentos:** processar transações financeiras de forma segura e confiável, como Stripe API ou PayPal API;
+- **API de Geolocalização:** integração de funcionalidades de geolocalização.
 
 ***
 
-
 # Detalhamento dos Módulos 🔍
 
-Podemos definir mais detalhes sobre os módulos da arquitetura do BoraJá:
-
-Entendido, vou reestruturar o detalhamento dos módulos do BoraJá! de acordo com os tópicos fornecidos:
+Podemos definir mais detalhes sobre os módulos da arquitetura do **BoraJá**:
 
 ### Camada de Visualização (Frontend)
 
@@ -64,12 +62,17 @@ Essa estruturação dos módulos do BoraJá! reflete a separação clara das res
 
 ***
 
-
 # Diagrama de Implantação 🚀
 
+Podemos definir visualmente como cada parte do sistema deverá ser mapeada:
+
+<p align="center"> 
+    <img src="https://i.imgur.com/JDDHuUF.png" width="700">
+</p>
+
+Este diagrama mostra a implantação física dos componentes do sistema BoraJá! em um ambiente de produção. A aplicação do cliente (frontend) é implantada nos dispositivos móveis dos usuários, enquanto a API do BoraJá! (backend) é implantada em um servidor remoto. O banco de dados PostgreSQL é utilizado para armazenar todos os dados do sistema.
 
 ***
-
 
 # Resumo 📝
 
