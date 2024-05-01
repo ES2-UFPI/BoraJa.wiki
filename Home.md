@@ -15,4 +15,4 @@ _BoraJá!_ é uma plataforma de caronas inteligente que permite aos usuários co
 
 - [Arquitetura do Projeto](https://github.com/ES2-UFPI/BoraJa/wiki/Arquitetura-do-Projeto)
 - [Levantamento de Requisitos](https://github.com/ES2-UFPI/BoraJa/wiki/Requisitos)
-- [Tutoriais](https://github.com/ES2-UFPI/BoraJa/wiki/Tutorais)
+- [Tutorial](https://github.com/ES2-UFPI/BoraJa/wiki/Tutorial)
