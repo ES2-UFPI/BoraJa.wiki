@@ -227,6 +227,10 @@ java -jar target/spring-boot-app-0.0.1-SNAPSHOT.jar
 
 O Spring Boot irá iniciar um servidor web em uma porta padrão (geralmente 8080). Você pode acessar a aplicação em seu navegador web usando a URL: `http://localhost:8080`.
 
+### Vídeos Auxiliares:
+* [Spring Boot 3 | Curso Completo](https://youtu.be/wlYvA2b1BWI?si=-T5Rbba2Rj3ruuXb)
+* [PROJETO FULLSTACK COM LOGIN USANDO SPRING SECURITY + JWT | BACKEND](https://youtu.be/tJCyNV1G0P4?si=DFLM9pS79ghMSxRJ)
+
 ***
 
 ## PostgreSQL 🐘
@@ -260,9 +264,14 @@ Isso abrirá o prompt do PostgreSQL onde você pode executar comandos SQL.
 
 Depois de concluir suas operações, você pode sair do prompt do PostgreSQL digitando `\q`.
 
+### Vídeos Auxiliares:
+* [Instalando o PostgreSQL e pgAdmin no Linux Ubuntu](https://youtu.be/1jSb4LJH1dw?si=whQ_RS3bhGH2rA_i)
+* [Instalando e configurando o PostgreSQL (com SSL)](https://youtu.be/VLpPLaGVJhI?si=HTz-82Px-47zhkHI)
+
 ***
 
 ## Boas Práticas 🌟
+Segue abaixo algumas boas práticas em Javascript que utilizamos no projeto.
 
 ### 1. Declarações no topo
 Declare as variáveis no início para melhor clareza e para ter um lugar para se procurar as variáveis locais. Isso também evita que façamos novas declarações.
