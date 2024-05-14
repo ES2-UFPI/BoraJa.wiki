@@ -38,6 +38,7 @@
 | Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | ... | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
 | Dockerizar Aplicação | Criar docker contêiner para a aplicação | [#5](https://github.com/ES2-UFPI/BoraJa/issues/5) | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
 | Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | ... | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Integrar API do OpenStreetMap | Criar layout básico da página de buscar viagem <br> Adicionar elementos de navegação e informações relevante | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
 
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
