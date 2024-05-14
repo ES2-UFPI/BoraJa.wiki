@@ -31,14 +31,14 @@
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
 | Home da Aplicação | Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
-| Criação do DB | Definição das tabelas de usuário (passageiro/motorista), viagem, etc | ... | 4 | [Heitor Moura](https://github.com/heitor-am) | Não |
-| Conexão com o DB | Conexão do back-end com o banco de dados | ... | 2 | [Heitor Moura](https://github.com/heitor-am) | Não |
-| API para consumo do DB |  Criação de API para consumir o conteúdo do banco de dados pelo front-end | ... | 5 | [Heitor Moura](https://github.com/heitor-am) | Não |
-| Inserção de Usuário/Veículo no DB |  Inserir no banco de dados valores iniciais para testes na aplicação | ... | 1 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
-| Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | ... | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Criação do DB | Definição das tabelas de usuário (passageiro/motorista), viagem, etc | [#6](https://github.com/ES2-UFPI/BoraJa/issues/6) | 4 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| Conexão com o DB | Conexão do back-end com o banco de dados | [#7](https://github.com/ES2-UFPI/BoraJa/issues/7) | 2 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| API para consumo do DB |  Criação de API para consumir o conteúdo do banco de dados pelo front-end | [#8](https://github.com/ES2-UFPI/BoraJa/issues/8) | 5 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| Inserção de Usuário/Veículo no DB |  Inserir no banco de dados valores iniciais para testes na aplicação | [#3](https://github.com/ES2-UFPI/BoraJa/issues/3) | 1 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | [#4](https://github.com/ES2-UFPI/BoraJa/issues/4) | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
 | Dockerizar Aplicação | Criar docker contêiner para a aplicação | [#5](https://github.com/ES2-UFPI/BoraJa/issues/5) | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
-| Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | ... | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
-| Integrar API do OpenStreetMap | Criar layout básico da página de buscar viagem <br> Adicionar elementos de navegação e informações relevante | [#2](https://github.com/ES2-UFPI/BoraJa/issues/10) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | [#9](https://github.com/ES2-UFPI/BoraJa/issues/9) | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Tela "Buscar Viagem" | Criar layout básico da página de buscar viagem <br> Adicionar elementos de navegação e informações relevante | [#10](https://github.com/ES2-UFPI/BoraJa/issues/10) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
 
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
