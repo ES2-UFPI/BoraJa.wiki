@@ -36,7 +36,7 @@
 | API para consumo do DB |  Criação de API para consumir o conteúdo do banco de dados pelo front-end | ... | 5 | [Heitor Moura](https://github.com/heitor-am) | Não |
 | Inserção de Usuário/Veículo no DB |  Inserir no banco de dados valores iniciais para testes na aplicação | ... | 1 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
 | Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | ... | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
-| Dockerizar Aplicação | Criar docker contêiner para a aplicação | ... | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Dockerizar Aplicação | Criar docker contêiner para a aplicação | [#5](https://github.com/ES2-UFPI/BoraJa/issues/5) | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
 | Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | ... | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
 
 ## Avaliação de Desempenho
