@@ -19,4 +19,5 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
-| TBA | TBA | TBA | TBA | TBA | TBA |
+| Home da Aplicação| Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+
