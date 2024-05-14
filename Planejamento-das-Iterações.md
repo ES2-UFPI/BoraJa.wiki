@@ -19,3 +19,4 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
+| TBA | TBA | TBA | TBA | TBA | TBA |
