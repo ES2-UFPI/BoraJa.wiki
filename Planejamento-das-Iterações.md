@@ -18,3 +18,4 @@
 
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
+| ------------ | --------- | ----- | ------ | ----------- | ---------- |
