@@ -2,8 +2,8 @@
 ## Informações do Sprint
 | Descrição  | Valor |
 | ------------- | ------------- |
-| Data de Início  | Content Cell  |
-| Data de Término  | Content Cell  |
-| Total de Pontos  | Content Cell  |
-| Duração  | Content Cell  |
+| Data de Início  | 14/05/2024  |
+| Data de Término  | TBA  |
+| Total de Pontos  | TBA  |
+| Duração  | TBA  |
 | Líder  | [Heitor Moura](https://github.com/heitor-am)  |
