@@ -15,3 +15,6 @@
 | [Flávio Basílio](https://github.com/flavioaquino)  | Desenvolvedor e Revisor |
 | [Luis Fernando](https://github.com/fernandoblima1)  | Desenvolvedor e Revisor  |
 | [Heitor Moura](https://github.com/heitor-am)  | Desenvolvedor e Revisor |
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
