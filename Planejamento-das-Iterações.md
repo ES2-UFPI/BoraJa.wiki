@@ -30,7 +30,14 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
-| Home da Aplicação| Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Home da Aplicação | Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Criação do DB | Definição das tabelas de usuário (passageiro/motorista), viagem, etc | ... | 4 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| Conexão com o DB | Conexão do back-end com o banco de dados | ... | 2 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| API para consumo do DB |  Criação de API para consumir o conteúdo do banco de dados pelo front-end | ... | 5 | [Heitor Moura](https://github.com/heitor-am) | Não |
+| Inserção de Usuário/Veículo no DB |  Inserir no banco de dados valores iniciais para testes na aplicação | ... | 1 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | ... | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Dockerizar Aplicação | Criar docker contêiner para a aplicação | ... | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | ... | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
 
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
