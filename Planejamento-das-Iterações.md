@@ -30,7 +30,7 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
-| Home da Aplicação | Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Home da Aplicação | Implementação da tela inicial da aplicação | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Sim |
 | Criação do DB | Definição das tabelas de usuário (passageiro/motorista), viagem, etc | [#6](https://github.com/ES2-UFPI/BoraJa/issues/6) | 4 | [Heitor Moura](https://github.com/heitor-am) | Não |
 | Conexão com o DB | Conexão do back-end com o banco de dados | [#7](https://github.com/ES2-UFPI/BoraJa/issues/7) | 2 | [Heitor Moura](https://github.com/heitor-am) | Não |
 | API para consumo do DB |  Criação de API para consumir o conteúdo do banco de dados pelo front-end | [#8](https://github.com/ES2-UFPI/BoraJa/issues/8) | 5 | [Heitor Moura](https://github.com/heitor-am) | Não |
