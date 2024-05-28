@@ -37,8 +37,8 @@
 | Inserção de Usuário/Veículo no DB |  Inserir no banco de dados valores iniciais para testes na aplicação | [#3](https://github.com/ES2-UFPI/BoraJa/issues/3) | 1 | [Antonio Geraldo](https://github.com/geraldojr1) | Sim |
 | Criar endpoints para inserção de Viagens | Criação de rotas para inserir viagens disponíveis | [#4](https://github.com/ES2-UFPI/BoraJa/issues/4) | 3 | [Antonio Geraldo](https://github.com/geraldojr1) | Sim |
 | Dockerizar Aplicação | Criar docker contêiner para a aplicação | [#5](https://github.com/ES2-UFPI/BoraJa/issues/5) | 2 | [Luis Fernando](https://github.com/fernandoblima1) | Sim |
-| Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | [#9](https://github.com/ES2-UFPI/BoraJa/issues/9) | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
-| Tela "Buscar Viagem" | Criar layout básico da página de buscar viagem <br> Adicionar elementos de navegação e informações relevante | [#10](https://github.com/ES2-UFPI/BoraJa/issues/10) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Integrar API do OpenStreetMap | Consumir a API de geolocalização OpenStreetMap | [#9](https://github.com/ES2-UFPI/BoraJa/issues/9) | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Sim |
+| Tela "Buscar Viagem" | Criar layout básico da página de buscar viagem <br> Adicionar elementos de navegação e informações relevante | [#10](https://github.com/ES2-UFPI/BoraJa/issues/10) | 2 | [Flávio Basílio](https://github.com/flavioaquino) | Sim |
 
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
