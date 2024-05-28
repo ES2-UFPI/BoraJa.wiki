@@ -15,7 +15,7 @@
 | ------------- | ------------- |
 | Data de Início  | 14/05/2024  |
 | Data de Término  | 28/05/2024 |
-| Total de Pontos  | TBA  |
+| Total de Pontos  | 25  |
 | Duração  | 14 dias  |
 | Líder  | [Heitor Moura](https://github.com/heitor-am)  |
 
@@ -43,9 +43,9 @@
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| Heitor | ... | 0.9 |
-| Luis Fernando | ... | 1.5 |
-| Flávio Basílio | ... | 0.9 |
+| Heitor | ... | 1 |
+| Luis Fernando | ... | 1.3 |
+| Flávio Basílio | ... | 1 |
 | Antonio Geraldo | ... | 0.7 |
 
 ## Sprint Review
