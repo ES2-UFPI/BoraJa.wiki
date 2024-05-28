@@ -43,10 +43,10 @@
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
+| Heitor | ... | 0.9 |
+| Luis Fernando | ... | 1.6 |
+| Flávio Basílio | ... | 0.9 |
+| Antonio Geraldo | ... | 0.6 |
 
 ## Sprint Review
 ### Planejado
