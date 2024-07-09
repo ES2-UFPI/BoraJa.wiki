@@ -83,12 +83,12 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
-| Integrar Keycloak | Integrar Keycloak para login/cadastro de usuários | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 2 | [Heitor Moura](https://github.com/heitor-am), [Luis Fernando](https://github.com/fernandoblima1) | Não |
-| Criar Tela de Usuário | Criar tela de usuário com informações disponíveis | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 1 | [Flávio Basílio](https://github.com/flavioaquino), [Antonio Geraldo](https://github.com/geraldojr1) | Não |
-| Exibir Informações do Usuário no Mapa | Mostrar a localização atual, informações do usuário e do carro em tela | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 3 | [Heitor Moura](https://github.com/heitor-am), [Flávio Basílio](https://github.com/flavioaquino) | Não |
-| Criar Sistema de Avaliações | Sistema de avaliações em estrelas para motoristas/passageiros | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
-| Função de Publicar Viagem | Funcionalidade para publicar viagem integrado com a API de geolocalização | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 5 | [Heitor Moura](https://github.com/heitor-am), [Antonio Geraldo](https://github.com/geraldojr1) | Não |
-| Função de Reservar Viagem | Funcionalidade para reservar viagem integrado com a API de geolocalização | [#2](https://github.com/ES2-UFPI/BoraJa/issues/2) | 5 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Integrar Keycloak | Integrar Keycloak para login/cadastro de usuários | [#20](https://github.com/ES2-UFPI/BoraJa/issues/20), [#21](https://github.com/ES2-UFPI/BoraJa/issues/21) | 2 | [Heitor Moura](https://github.com/heitor-am), [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Criar Tela de Usuário | Criar tela de usuário com informações disponíveis | [#22](https://github.com/ES2-UFPI/BoraJa/issues/22), [#23](https://github.com/ES2-UFPI/BoraJa/issues/23) | 1 | [Flávio Basílio](https://github.com/flavioaquino), [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Exibir Informações do Usuário no Mapa | Mostrar a localização atual, informações do usuário e do carro em tela | [#24](https://github.com/ES2-UFPI/BoraJa/issues/24), [#25](https://github.com/ES2-UFPI/BoraJa/issues/25) | 3 | [Heitor Moura](https://github.com/heitor-am), [Flávio Basílio](https://github.com/flavioaquino) | Não |
+| Criar Sistema de Avaliações | Sistema de avaliações em estrelas para motoristas/passageiros | [#26](https://github.com/ES2-UFPI/BoraJa/issues/26), [#27](https://github.com/ES2-UFPI/BoraJa/issues/27) | 4 | [Luis Fernando](https://github.com/fernandoblima1) | Não |
+| Função de Publicar Viagem | Funcionalidade para publicar viagem integrado com a API de geolocalização | [#28](https://github.com/ES2-UFPI/BoraJa/issues/28)  | 5 | [Heitor Moura](https://github.com/heitor-am), [Antonio Geraldo](https://github.com/geraldojr1) | Não |
+| Função de Reservar Viagem | Funcionalidade para reservar viagem integrado com a API de geolocalização | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | 5 | [Flávio Basílio](https://github.com/flavioaquino) | Não |
 
 
 ## Avaliação de Desempenho
