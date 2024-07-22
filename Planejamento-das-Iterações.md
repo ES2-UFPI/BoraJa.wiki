@@ -116,7 +116,7 @@
 - Função de Reservar Viagem *
 ## Sprint Retrospective
 ### Problemas
-- Ao final da sprint, houveram problemas de contato do Frontend com o Backend para a Publicação de Viagens, atrapalhando as funcionalidades de Reserva de Viagens #29 e a Interface de Avaliação #27, e deixando pendências a Issue Exibir Localização Atual no Mapa do Frontend(https://github.com/ES2-UFPI/BoraJa/issues/25) #25
+- Ao final da sprint, houveram problemas de contato do Frontend com o Backend para a Publicação de Viagens, atrapalhando as funcionalidades de Reserva de Viagens [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) e a Interface de Avaliação [#27](https://github.com/ES2-UFPI/BoraJa/issues/27), e deixando pendências a Issue Exibir Localização Atual no Mapa do Frontend [#25](https://github.com/ES2-UFPI/BoraJa/issues/25)
 ### Ações
 - ...
 
