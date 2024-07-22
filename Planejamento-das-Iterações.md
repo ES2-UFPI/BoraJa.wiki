@@ -101,13 +101,22 @@
 
 ## Sprint Review
 ### Planejado
-- ...
+- Integrar Keycloak
+- Criar Tela de Usuário
+- Exibir Informações do Usuário no Mapa
+- Criar Sistema de Avaliações
+- Função de Publicar Viagem
+- Função de Reservar Viagem
 ### Implementado
-- ...
-
+- Integrado Keycloak
+- Criada Tela de Usuário
+- Exibindo Informações do Usuário no Mapa
+- Criado Sistema de Avaliações
+- Função de Publicar Viagem *
+- Função de Reservar Viagem *
 ## Sprint Retrospective
 ### Problemas
-- ...
+- Ao final da sprint, houveram problemas de contato do Frontend com o Backend para a Publicação de Viagens, atrapalhando as funcionalidades de Reserva de Viagens #29 e a Interface de Avaliação #27, e deixando pendências a Issue Exibir Localização Atual no Mapa do Frontend(https://github.com/ES2-UFPI/BoraJa/issues/25) #25
 ### Ações
 - ...
 
