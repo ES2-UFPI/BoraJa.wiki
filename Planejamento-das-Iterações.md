@@ -94,10 +94,10 @@
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| Heitor | ... |  |
-| Luis Fernando | ... |  |
-| Flávio Basílio | ... |  |
-| Antonio Geraldo | ... |  |
+| Heitor | Manteve a constância no desenvolvimento, e teve grande papel no preenchimento da documentação para a 2° Sprint | 1 |
+| Luis Fernando | Realizou manutenção do Back-End da aplicação de forma eficiente e com bastante proficiência, sem dificuldades e necessidade de auxílio. | 1 |
+| Flávio Basílio | Cuidou da parte de Front-End da aplicação de forma eficiente e com bastante proficiência, sem dificuldades e maior necessidade de auxílio. | 1 |
+| Antonio Geraldo | Teve um pouco de dificuldades para manusear a ferramenta utilizada para o desenvolvimento da aplicação, mas conseguiu realizar as Issues designadas com auxílio. | 1 |
 
 ## Sprint Review
 ### Planejado
