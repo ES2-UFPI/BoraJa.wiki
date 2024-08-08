@@ -163,28 +163,30 @@
 
 | Membro | Descrição | Issue | Commit |
 | ------ | --------- | ----- | ------ |
-| Flávio |  |  |
+| Flávio | Criação de testes na tela de motorista. | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39). [#40](https://github.com/ES2-UFPI/BoraJa/issues/40) | [https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd](https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd) |
 | Luis Fernando | | | |
-| Heitor | | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d](https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d) |
+| Heitor | Criação de testes na tela de reserva de viagem. | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d](https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d) |
 | Antonio Geraldo |  |  |
 
 ## Indícios de Refactoring
 
 | Membro | Descrição | Issue | Commit |
 | ------ | --------- | ----- | ------ |
-| Flávio |  |  |
+| Flávio | Refactoring na tela de motorista. | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39). [#40](https://github.com/ES2-UFPI/BoraJa/issues/40) | [https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd](https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd) |
 | Luis Fernando | | | |
-| Heitor | | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88](https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88) |
+| Heitor | Refactoring na tela de reserva de viagem. | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88](https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88) |
 | Antonio Geraldo |  |  |
 
 ## Padrão de Projeto
 
 ### - Singleton:
 
-
+Na camada de visualização, o padrão Singleton é utilizado para gerenciar o estado de autenticação dos usuários, garantindo que apenas uma instância da classe de autenticação seja criada durante toda a execução do sistema. Isso evita inconsistências e problemas de concorrência durante o processo de autenticação.
 
 ### - Factory:
 
+Na camada de lógica, o padrão Factory é empregado para instanciar objetos de autenticação de forma flexível e desacoplada. Isso permite que a criação de objetos de autenticação seja centralizada em uma fábrica, facilitando futuras alterações na implementação ou na configuração desses objetos.
 
 ### - Facade:
 
+Na camada de lógica, o padrão Facade é utilizado para simplificar a interação do sistema com o banco de dados. Uma fachada é criada para encapsular a complexidade das operações de acesso ao banco de dados, fornecendo uma interface simples e unificada para o restante do sistema. Isso ajuda a reduzir a dependência entre os componentes e facilita a manutenção do código.
