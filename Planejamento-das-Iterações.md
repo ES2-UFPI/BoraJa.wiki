@@ -143,12 +143,13 @@
 ## História Planejada do Sprint
 | Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
 | ------------ | --------- | ----- | ------ | ----------- | ---------- |
-|  |  | |  |  |
-|  |  |  |  |  |
-| |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  | |  |
-|  |  |  |  |  |
+| Subir banco de dados para a nuvem | Subir banco de dados para a nuvem para facilitar o acesso dos serviços. | [#37](https://github.com/ES2-UFPI/BoraJa/issues/37) |  |  | Sim |
+| Implementação dos padrões de projeto | Implementação dos padrões de projeto previstos no projeto da aplicação. | [#38](https://github.com/ES2-UFPI/BoraJa/issues/38) | | | Sim |
+| Implementação de testes | Implementação de pelo menos um caso de teste por membro da equipe (preferencialmente usando TDD). | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39) |  |  | Sim |
+| Realização de Refactoring | Realização de pelo menos um refactoring por membro da equipe. | [#40](https://github.com/ES2-UFPI/BoraJa/issues/40) |  |  | Sim |
+| Possibilidade de paradas - Frontend (Opcional) | Implementar funcionalidade de paradas à viagem. | [#41](https://github.com/ES2-UFPI/BoraJa/issues/41) | | | Sim |
+| Possibilidade de paradas - Backend (Opcional) | Alteração no Backend para receber paradas à viagem. | [#42](https://github.com/ES2-UFPI/BoraJa/issues/42) |  | | Sim |
+| Adicionar saldo de conta (Opcional) | Adicionar funcionalidades de saldo de conta para usuário na aplicação. | [#43](https://github.com/ES2-UFPI/BoraJa/issues/43) | | | Sim |
 
 
 ## Avaliação de Desempenho
