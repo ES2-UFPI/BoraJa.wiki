@@ -165,7 +165,7 @@
 | Membro | Descrição | Issue | Commit |
 | ------ | --------- | ----- | ------ |
 | Flávio | Criação de testes na tela de motorista. | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39). [#40](https://github.com/ES2-UFPI/BoraJa/issues/40) | [https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd](https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd) |
-| Luis Fernando | Criação de testes unitários para o backend | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39) | (https://github.com/ES2-UFPI/BoraJa/commit/f9a8cd72a85f90f79c77da66264035d0a1b9ed82)[https://github.com/ES2-UFPI/BoraJa/commit/f9a8cd72a85f90f79c77da66264035d0a1b9ed82] |
+| Luis Fernando | Criação de testes unitários para o backend | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39) | [https://github.com/ES2-UFPI/BoraJa/commit/f9a8cd72a85f90f79c77da66264035d0a1b9ed82](https://github.com/ES2-UFPI/BoraJa/commit/f9a8cd72a85f90f79c77da66264035d0a1b9ed82) |
 | Heitor | Criação de testes na tela de reserva de viagem. | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d](https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d) |
 | Antonio Geraldo |  |  |
 
@@ -174,7 +174,7 @@
 | Membro | Descrição | Issue | Commit |
 | ------ | --------- | ----- | ------ |
 | Flávio | Refactoring na tela de motorista. | [#39](https://github.com/ES2-UFPI/BoraJa/issues/39). [#40](https://github.com/ES2-UFPI/BoraJa/issues/40) | [https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd](https://github.com/ES2-UFPI/BoraJa/commit/2312e078290852f9098a15416b932015089e87fd) |
-| Luis Fernando | Refactoring nas consultas ao banco | [#38](https://github.com/ES2-UFPI/BoraJa/issues/38) | (https://github.com/ES2-UFPI/BoraJa/commit/c055f9b59d80b7071bc0993503be825d421f1ad5)[https://github.com/ES2-UFPI/BoraJa/commit/c055f9b59d80b7071bc0993503be825d421f1ad5] |
+| Luis Fernando | Refactoring nas consultas ao banco | [#38](https://github.com/ES2-UFPI/BoraJa/issues/38) | [https://github.com/ES2-UFPI/BoraJa/commit/c055f9b59d80b7071bc0993503be825d421f1ad5](https://github.com/ES2-UFPI/BoraJa/commit/c055f9b59d80b7071bc0993503be825d421f1ad5) |
 | Heitor | Refactoring na tela de reserva de viagem. | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88](https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88) |
 | Antonio Geraldo |  |  |
 
