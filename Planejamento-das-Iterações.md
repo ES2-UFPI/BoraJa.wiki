@@ -123,5 +123,68 @@
 ***
 
 # 3° Iteração
-...
+## Informações do Sprint
+| Descrição  | Valor |
+| ------------- | ------------- |
+| Data de Início  | 09/07/2024  |
+| Data de Término  | 08/07/2024 |
+| Total de Pontos  | 20 |
+| Duração  | 7 dias  |
+| Líder  | [Luis Fernando](https://github.com/fernandoblima1)  |
+
+## Papéis
+| Nome  | Função |
+| ------------- | ------------- |
+| Desenvolvedor e Revisor | [Heitor Moura](https://github.com/heitor-am) | 
+| Desenvolvedor e Revisor | [Antonio Geraldo](https://github.com/geraldojr1) |
+| Dono do Produto, Desenvolvedor e Revisor | [Flávio Basílio](https://github.com/flavioaquino) |
+| Desenvolvedor e Revisor | [Luis Fernando](https://github.com/fernandoblima1) |
+
+## História Planejada do Sprint
+| Backlog Item | Atividade | Issue | Pontos | Responsável | Finalizada |
+| ------------ | --------- | ----- | ------ | ----------- | ---------- |
+|  |  | |  |  |
+|  |  |  |  |  |
+| |  |  |  |
+|  |  |  |  |  |  |
+|  |  |  | |  |
+|  |  |  |  |  |
+
+
+## Avaliação de Desempenho
+| Membro | Desempenho | Avaliação |
+| ------ | ---------- | --------- |
+| Heitor |  | 1 |
+| Luis Fernando |  | 1 |
+| Flávio Basílio |  | 1 |
+| Antonio Geraldo |  | 1 |
+
+## Indícios de Testes Unitários
+
+| Membro | Descrição | Issue | Commit |
+| ------ | --------- | ----- | ------ |
+| Flávio |  |  |
+| Luis Fernando | | | |
+| Heitor | | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d](https://github.com/ES2-UFPI/BoraJa/commit/f2930b6ae93abb820f5c3cd54aec9242d6a4275d) |
+| Antonio Geraldo |  |  |
+
+## Indícios de Refactoring
+
+| Membro | Descrição | Issue | Commit |
+| ------ | --------- | ----- | ------ |
+| Flávio |  |  |
+| Luis Fernando | | | |
+| Heitor | | [#29](https://github.com/ES2-UFPI/BoraJa/issues/29) | [https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88](https://github.com/ES2-UFPI/BoraJa/commit/5e0e289c91877ce776a58337081fc1fc61e85c88) |
+| Antonio Geraldo |  |  |
+
+## Padrão de Projeto
+
+### - Singleton:
+
+
+
+### - Factory:
+
+
+### - Facade:
 
