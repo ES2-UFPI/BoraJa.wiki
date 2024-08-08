@@ -155,10 +155,10 @@
 ## Avaliação de Desempenho
 | Membro | Desempenho | Avaliação |
 | ------ | ---------- | --------- |
-| Heitor |  | 1 |
-| Luis Fernando |  | 1 |
-| Flávio Basílio |  | 1 |
-| Antonio Geraldo |  | 1 |
+| Heitor |  | 1.2 |
+| Luis Fernando |  | 1.2 |
+| Flávio Basílio |  | 1.2 |
+| Antonio Geraldo |  | 0.4 |
 
 ## Indícios de Testes Unitários
 
